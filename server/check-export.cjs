@@ -1,0 +1,2 @@
+const fs=require('node:fs'),{fixture}=require('./test/fixture.cjs'),{importSnapshot}=require('./import-sqlite.cjs')
+;(async()=>{const db=await fixture({seed:false});try{const result=await importSnapshot(db,JSON.parse(fs.readFileSync(process.argv[2],'utf8')),{dryRun:true});console.log('PASS: exportación de la base actual validada en PostgreSQL, sin importación remota ni cambios en SQLite. Conteos:',JSON.stringify(result.counts))}finally{await db.close()}})().catch(e=>{console.error(e.message);process.exitCode=1})

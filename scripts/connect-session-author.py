@@ -1,0 +1,3 @@
+from pathlib import Path
+p=Path('electron-main.cjs');s=p.read_text(encoding='utf-8').replace("          'Gabriel Vera'","          auth.requireUser(event).nombre");p.write_text(s,encoding='utf-8')
+p=Path('src/components/Sales.tsx');s=p.read_text(encoding='utf-8');s="import { useSession } from './AuthGate'\n"+s;s=s.replace("  const { names: paymentMethods }", "  const { user: currentUser } = useSession()\n  const { names: paymentMethods }",1).replace("      payMethod: paymentMethods[0] || '',", "      payMethod: paymentMethods[0] || '',\n      seller: currentUser.nombre,",1);p.write_text(s,encoding='utf-8')

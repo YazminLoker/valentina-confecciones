@@ -1,0 +1,1 @@
+{"name":"valentina-central-api","version":"2.0.0","private":true,"type":"commonjs","engines":{"node":">=22"},"scripts":{"start":"node --env-file-if-exists=.env index.cjs","migrate":"node --env-file-if-exists=.env migrate.cjs","test":"node --test test/*.test.cjs"},"dependencies":{"pg":"^8.16.0"},"devDependencies":{"@electric-sql/pglite":"^0.3.14"}}

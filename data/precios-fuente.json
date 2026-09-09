@@ -1,0 +1,2789 @@
+{
+  "archivo": "COSTOS act.xlsx",
+  "celdas": [
+    {
+      "key": "REMERAS|REMERA ALGODÓN ADULTO AL CORAZÓN|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C3",
+      "value": 15600,
+      "final": 18876,
+      "formula": "=C3*1.21"
+    },
+    {
+      "key": "REMERAS|REMERA ALGODÓN ADULTO AL CORAZÓN|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H3",
+      "value": null,
+      "final": 0,
+      "formula": "=H3*1.21"
+    },
+    {
+      "key": "REMERAS|REMERA ALGODÓN ADULTO CORAZÓN Y ESPALDA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C4",
+      "value": 21600,
+      "final": 26136,
+      "formula": "=C4*1.21"
+    },
+    {
+      "key": "REMERAS|REMERA ALGODÓN ADULTO CORAZÓN Y ESPALDA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H4",
+      "value": null,
+      "final": 0,
+      "formula": "=H4*1.21"
+    },
+    {
+      "key": "REMERAS|REMERA ALGODÓN ADULTO CORAZÓN + ESPALDA + MANGA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C5",
+      "value": 23100,
+      "final": 27951,
+      "formula": "=C5*1.21"
+    },
+    {
+      "key": "REMERAS|REMERA ALGODÓN ADULTO CORAZÓN + ESPALDA + MANGA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H5",
+      "value": null,
+      "final": 0,
+      "formula": "=H5*1.21"
+    },
+    {
+      "key": "REMERAS|REMERA ALGODÓN NIÑO AL CORAZÓN|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C7",
+      "value": 12900,
+      "final": 15609,
+      "formula": "=C7*1.21"
+    },
+    {
+      "key": "REMERAS|REMERA ALGODÓN NIÑO AL CORAZÓN|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H7",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "REMERAS|REMERA ALGODÓN NIÑO CORAZÓN Y ESPALDA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C8",
+      "value": 18900,
+      "final": 22869,
+      "formula": "=C8*1.21"
+    },
+    {
+      "key": "REMERAS|REMERA ALGODÓN NIÑO CORAZÓN Y ESPALDA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H8",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "REMERAS|REMERA ALGODÓN NIÑO CORAZÓN + ESPALDA + MANGA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C9",
+      "value": 20400,
+      "final": 24684,
+      "formula": "=C9*1.21"
+    },
+    {
+      "key": "REMERAS|REMERA ALGODÓN NIÑO CORAZÓN + ESPALDA + MANGA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H9",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "CHOMBAS|CHOMBA ALGODÓN ADULTO AL CORAZÓN|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C11",
+      "value": 21750,
+      "final": 26317.5,
+      "formula": "=C11*1.21"
+    },
+    {
+      "key": "CHOMBAS|CHOMBA ALGODÓN ADULTO AL CORAZÓN|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H11",
+      "value": 29000,
+      "final": 35090,
+      "formula": "=H11*1.21"
+    },
+    {
+      "key": "CHOMBAS|CHOMBA ALGODÓN ADULTO AL CORAZÓN Y ESPALDA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C12",
+      "value": 27750,
+      "final": 33577.5,
+      "formula": "=C12*1.21"
+    },
+    {
+      "key": "CHOMBAS|CHOMBA ALGODÓN ADULTO AL CORAZÓN Y ESPALDA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H12",
+      "value": 37000,
+      "final": 44770,
+      "formula": "=H12*1.21"
+    },
+    {
+      "key": "CHOMBAS|CHOMBA ALGODÓN ADULTO CORAZÓN, ESPALDA Y MANGA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C13",
+      "value": 29250,
+      "final": 35392.5,
+      "formula": "=C13*1.21"
+    },
+    {
+      "key": "CHOMBAS|CHOMBA ALGODÓN ADULTO CORAZÓN, ESPALDA Y MANGA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H13",
+      "value": null,
+      "final": 0,
+      "formula": "=H13*1.21"
+    },
+    {
+      "key": "CHOMBAS|CHOMBA ALGODÓN NIÑO AL CORAZÓN|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C15",
+      "value": null,
+      "final": 0,
+      "formula": "=C15*1.21"
+    },
+    {
+      "key": "CHOMBAS|CHOMBA ALGODÓN NIÑO AL CORAZÓN|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H15",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "CHOMBAS|CHOMBA ALGODÓN NIÑO AL CORAZÓN Y ESPALDA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C16",
+      "value": null,
+      "final": 0,
+      "formula": "=C16*1.21"
+    },
+    {
+      "key": "CHOMBAS|CHOMBA ALGODÓN NIÑO AL CORAZÓN Y ESPALDA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H16",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "CHOMBAS|CHOMBA ALGODÓN NIÑO CORAZÓN, ESPALDA Y MANGA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C17",
+      "value": null,
+      "final": 0,
+      "formula": "=C17*1.21"
+    },
+    {
+      "key": "CHOMBAS|CHOMBA ALGODÓN NIÑO CORAZÓN, ESPALDA Y MANGA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H17",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "CHOMBAS|CHOMBA PIQUÉ AL CORAZÓN|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C19",
+      "value": 26250,
+      "final": 31762.5,
+      "formula": "=C19*1.21"
+    },
+    {
+      "key": "CHOMBAS|CHOMBA PIQUÉ AL CORAZÓN|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H19",
+      "value": 35000,
+      "final": 42350,
+      "formula": "=H19*1.21"
+    },
+    {
+      "key": "CHOMBAS|CHOMBA PIQUÉ AL CORAZÓN Y ESPALDA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C20",
+      "value": 32250,
+      "final": 39022.5,
+      "formula": "=C20*1.21"
+    },
+    {
+      "key": "CHOMBAS|CHOMBA PIQUÉ AL CORAZÓN Y ESPALDA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H20",
+      "value": 43000,
+      "final": 52030,
+      "formula": "=H20*1.21"
+    },
+    {
+      "key": "CHOMBAS|CHOMBA PIQUÉ CORAZÓN, ESPALDA Y MANGA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C21",
+      "value": 0,
+      "final": 0,
+      "formula": "=C21*1.21"
+    },
+    {
+      "key": "CHOMBAS|CHOMBA PIQUÉ CORAZÓN, ESPALDA Y MANGA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H21",
+      "value": null,
+      "final": 0,
+      "formula": "=H21*1.21"
+    },
+    {
+      "key": "CHOMBAS|CHOMBA PIQUÉ NIÑO AL CORAZÓN|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C23",
+      "value": 22500,
+      "final": 27225,
+      "formula": "=C23*1.21"
+    },
+    {
+      "key": "CHOMBAS|CHOMBA PIQUÉ NIÑO AL CORAZÓN|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H23",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "CHOMBAS|CHOMBA PIQUÉ NIÑO AL CORAZÓN Y ESPALDA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C24",
+      "value": 28500,
+      "final": 34485,
+      "formula": "=C24*1.21"
+    },
+    {
+      "key": "CHOMBAS|CHOMBA PIQUÉ NIÑO AL CORAZÓN Y ESPALDA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H24",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "CHOMBAS|CHOMBA PIQUÉ NIÑO CORAZÓN, ESPALDA Y MANGA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C25",
+      "value": 30000,
+      "final": 36300,
+      "formula": "=C25*1.21"
+    },
+    {
+      "key": "CHOMBAS|CHOMBA PIQUÉ NIÑO CORAZÓN, ESPALDA Y MANGA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H25",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "CHALECOS|CHALECOS INFLABLES AL CORAZÓN|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C27",
+      "value": 28500,
+      "final": 34485,
+      "formula": "=C27*1.21"
+    },
+    {
+      "key": "CHALECOS|CHALECOS INFLABLES AL CORAZÓN|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H27",
+      "value": 38000,
+      "final": 45980,
+      "formula": "=H27*1.21"
+    },
+    {
+      "key": "CHALECOS|CHALECOS INFLABLES AL CORAZÓN Y ESPALDA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C28",
+      "value": 34500,
+      "final": 41745,
+      "formula": "=C28*1.21"
+    },
+    {
+      "key": "CHALECOS|CHALECOS INFLABLES AL CORAZÓN Y ESPALDA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H28",
+      "value": 46000,
+      "final": 55660,
+      "formula": "=H28*1.21"
+    },
+    {
+      "key": "CHALECOS|CHALECOS INFLABLES AL CORAZÓN, ESPALDA Y MANGA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C29",
+      "value": 36000,
+      "final": 43560,
+      "formula": "=C29*1.21"
+    },
+    {
+      "key": "CHALECOS|CHALECOS INFLABLES AL CORAZÓN, ESPALDA Y MANGA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H29",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "CHALECOS|CHALECOS INFLABLES NIÑO AL CORAZÓN|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C31",
+      "value": 25500,
+      "final": 30855,
+      "formula": "=C31*1.21"
+    },
+    {
+      "key": "CHALECOS|CHALECOS INFLABLES NIÑO AL CORAZÓN|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H31",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "CHALECOS|CHALECOS INFLABLES NIÑO AL CORAZÓN Y ESPALDA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C32",
+      "value": 31500,
+      "final": 38115,
+      "formula": "=C32*1.21"
+    },
+    {
+      "key": "CHALECOS|CHALECOS INFLABLES NIÑO AL CORAZÓN Y ESPALDA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H32",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "CHALECOS|CHALECOS INFLABLES NIÑO AL CORAZÓN, ESPALDA Y MANGA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C33",
+      "value": 33000,
+      "final": 39930,
+      "formula": "=C33*1.21"
+    },
+    {
+      "key": "CHALECOS|CHALECOS INFLABLES NIÑO AL CORAZÓN, ESPALDA Y MANGA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H33",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "CHALECOS|CHALECOS POLAR AL CORAZÓN|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C35",
+      "value": 20250,
+      "final": 24502.5,
+      "formula": "=C35*1.21"
+    },
+    {
+      "key": "CHALECOS|CHALECOS POLAR AL CORAZÓN|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H35",
+      "value": null,
+      "final": 0,
+      "formula": "=H35*1.21"
+    },
+    {
+      "key": "CHALECOS|CHALECOS POLAR AL CORAZÓN Y ESPALDA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C36",
+      "value": 26250,
+      "final": 31762.5,
+      "formula": "=C36*1.21"
+    },
+    {
+      "key": "CHALECOS|CHALECOS POLAR AL CORAZÓN Y ESPALDA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H36",
+      "value": null,
+      "final": 0,
+      "formula": "=H36*1.21"
+    },
+    {
+      "key": "CHALECOS|CHALECOS POLAR AL CORAZÓN, ESPALDA Y MANGA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C37",
+      "value": 27750,
+      "final": 33577.5,
+      "formula": "=C37*1.21"
+    },
+    {
+      "key": "CHALECOS|CHALECOS POLAR AL CORAZÓN, ESPALDA Y MANGA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H37",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "CAMPERAS|CAMPERAS INFLABLES AL CORAZÓN|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C39",
+      "value": 33000,
+      "final": 39930,
+      "formula": "=C39*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERAS INFLABLES AL CORAZÓN|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H39",
+      "value": null,
+      "final": 0,
+      "formula": "=H39*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERAS INFLABLES AL CORAZÓN Y ESPALDA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C40",
+      "value": 39000,
+      "final": 47190,
+      "formula": "=C40*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERAS INFLABLES AL CORAZÓN Y ESPALDA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H40",
+      "value": null,
+      "final": 0,
+      "formula": "=H40*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERAS INFLABLES AL CORAZÓN, ESPALDA Y MANGA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C41",
+      "value": 40500,
+      "final": 49005,
+      "formula": "=C41*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERAS INFLABLES AL CORAZÓN, ESPALDA Y MANGA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H41",
+      "value": null,
+      "final": 0,
+      "formula": "=H41*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERAS INFLABLES NIÑO AL CORAZÓN|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C43",
+      "value": 30000,
+      "final": 36300,
+      "formula": "=C43*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERAS INFLABLES NIÑO AL CORAZÓN|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H43",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "CAMPERAS|CAMPERAS INFLABLES NIÑO AL CORAZÓN Y ESPALDA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C44",
+      "value": 36000,
+      "final": 43560,
+      "formula": "=C44*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERAS INFLABLES NIÑO AL CORAZÓN Y ESPALDA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H44",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "CAMPERAS|CAMPERAS INFLABLES NIÑO AL CORAZÓN, ESPALDA Y MANGA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C45",
+      "value": 37500,
+      "final": 45375,
+      "formula": "=C45*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERAS INFLABLES NIÑO AL CORAZÓN, ESPALDA Y MANGA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H45",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "CAMPERAS|CAMPERAS NEOPRENO AL CORAZÓN|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C47",
+      "value": 49500,
+      "final": 59895,
+      "formula": "=C47*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERAS NEOPRENO AL CORAZÓN|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H47",
+      "value": null,
+      "final": 0,
+      "formula": "=H47*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERAS NEOPRENO AL CORAZÓN Y ESPALDA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C48",
+      "value": 55500,
+      "final": 67155,
+      "formula": "=C48*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERAS NEOPRENO AL CORAZÓN Y ESPALDA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H48",
+      "value": null,
+      "final": 0,
+      "formula": "=H48*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERAS NEOPRENO AL CORAZÓN, ESPALDA Y MANGA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C49",
+      "value": 57000,
+      "final": 68970,
+      "formula": "=C49*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERAS NEOPRENO AL CORAZÓN, ESPALDA Y MANGA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H49",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "CAMPERAS|CAMPERAS TRUCKER AL CORAZÓN|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C51",
+      "value": 54000,
+      "final": 65340,
+      "formula": "=C51*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERAS TRUCKER AL CORAZÓN|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H51",
+      "value": null,
+      "final": 0,
+      "formula": "=H51*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERAS TRUCKER AL CORAZÓN Y ESPALDA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C52",
+      "value": 60000,
+      "final": 72600,
+      "formula": "=C52*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERAS TRUCKER AL CORAZÓN Y ESPALDA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H52",
+      "value": null,
+      "final": 0,
+      "formula": "=H52*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERAS TRUCKER AL CORAZÓN, ESPALDA Y MANGA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C53",
+      "value": 61500,
+      "final": 74415,
+      "formula": "=C53*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERAS TRUCKER AL CORAZÓN, ESPALDA Y MANGA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H53",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO ACETATO LOGO AL CORAZÓN|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C55",
+      "value": 60000,
+      "final": 72600,
+      "formula": "=C55*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO ACETATO LOGO AL CORAZÓN|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H55",
+      "value": null,
+      "final": 0,
+      "formula": "=H55*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO ACETATO LOGO AL CORAZÓN Y ESPALDA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C56",
+      "value": 66000,
+      "final": 79860,
+      "formula": "=C56*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO ACETATO LOGO AL CORAZÓN Y ESPALDA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H56",
+      "value": null,
+      "final": 0,
+      "formula": "=H56*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO ACETATO LOGO AL CORAZÓN, ESPALDA Y MANGA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C57",
+      "value": 67500,
+      "final": 81675,
+      "formula": "=C57*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO ACETATO LOGO AL CORAZÓN, ESPALDA Y MANGA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H57",
+      "value": null,
+      "final": 0,
+      "formula": "=H57*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO NIÑO ACETATO LOGO AL CORAZÓN|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C59",
+      "value": 40200,
+      "final": 48642,
+      "formula": "=C59*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO NIÑO ACETATO LOGO AL CORAZÓN|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H59",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO NIÑO ACETATO LOGO AL CORAZÓN Y ESPALDA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C60",
+      "value": 46200,
+      "final": 55902,
+      "formula": "=C60*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO NIÑO ACETATO LOGO AL CORAZÓN Y ESPALDA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H60",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO NIÑO ACETATO LOGO AL CORAZÓN, ESPALDA Y MANGA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C61",
+      "value": 47700,
+      "final": 57717,
+      "formula": "=C61*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO NIÑO ACETATO LOGO AL CORAZÓN, ESPALDA Y MANGA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H61",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO ALGODÓN CON LOGO AL CORAZÓN|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C63",
+      "value": 32250,
+      "final": 39022.5,
+      "formula": "=C63*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO ALGODÓN CON LOGO AL CORAZÓN|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H63",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO ALGODÓN CON LOGO AL CORAZÓN Y ESPALDA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C64",
+      "value": 38250,
+      "final": 46282.5,
+      "formula": "=C64*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO ALGODÓN CON LOGO AL CORAZÓN Y ESPALDA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H64",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO ALGODÓN CON LOGO AL CORAZÓN, ESPALDA Y MANGA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C65",
+      "value": 39750,
+      "final": 48097.5,
+      "formula": "=C65*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO ALGODÓN CON LOGO AL CORAZÓN, ESPALDA Y MANGA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H65",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO NIÑO ALGODÓN CON LOGO AL CORAZÓN|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C67",
+      "value": null,
+      "final": 0,
+      "formula": "=C67*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO NIÑO ALGODÓN CON LOGO AL CORAZÓN|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H67",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO NIÑO ALGODÓN CON LOGO AL CORAZÓN Y ESPALDA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C68",
+      "value": null,
+      "final": 0,
+      "formula": "=C68*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO NIÑO ALGODÓN CON LOGO AL CORAZÓN Y ESPALDA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H68",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO NIÑO ALGODÓN CON LOGO AL CORAZÓN, ESPALDA Y MANGA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C69",
+      "value": null,
+      "final": 0,
+      "formula": "=C69*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO NIÑO ALGODÓN CON LOGO AL CORAZÓN, ESPALDA Y MANGA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H69",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "BUZOS|BUZO ALGODÓN ADULTO CUELLO REDONDO AL CORAZÓN|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C71",
+      "value": 27000,
+      "final": 32670,
+      "formula": "=C71*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO ALGODÓN ADULTO CUELLO REDONDO AL CORAZÓN|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H71",
+      "value": null,
+      "final": 0,
+      "formula": "=H71*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO ALGODÓN ADULTO CUELLO REDONDO AL CORAZÓN Y ESPALDA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C72",
+      "value": 33000,
+      "final": 39930,
+      "formula": "=C72*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO ALGODÓN ADULTO CUELLO REDONDO AL CORAZÓN Y ESPALDA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H72",
+      "value": null,
+      "final": 0,
+      "formula": "=H72*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO ALGODÓN ADULTO CUELLO REDONDO CORAZÓN, ESPALDA Y MANGA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C73",
+      "value": 34500,
+      "final": 41745,
+      "formula": "=C73*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO ALGODÓN ADULTO CUELLO REDONDO CORAZÓN, ESPALDA Y MANGA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H73",
+      "value": null,
+      "final": 0,
+      "formula": "=H73*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO ALGODÓN NIÑO CUELLO REDONDO AL CORAZÓN|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C75",
+      "value": null,
+      "final": 0,
+      "formula": "=C75*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO ALGODÓN NIÑO CUELLO REDONDO AL CORAZÓN|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H75",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "BUZOS|BUZO ALGODÓN NIÑO CUELLO REDONDO AL CORAZÓN Y ESPALDA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C76",
+      "value": null,
+      "final": 0,
+      "formula": "=C76*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO ALGODÓN NIÑO CUELLO REDONDO AL CORAZÓN Y ESPALDA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H76",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "BUZOS|BUZO ALGODÓN NIÑO CUELLO REDONDO CORAZÓN, ESPALDA Y MANGA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C77",
+      "value": null,
+      "final": 0,
+      "formula": "=C77*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO ALGODÓN NIÑO CUELLO REDONDO CORAZÓN, ESPALDA Y MANGA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H77",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "BUZOS|BUZO POLAR LOGO AL CORAZÓN|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C79",
+      "value": 28500,
+      "final": 34485,
+      "formula": "=C79*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO POLAR LOGO AL CORAZÓN|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H79",
+      "value": null,
+      "final": 0,
+      "formula": "=H79*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO POLAR LOGO CORAZÓN Y ESPALDA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C80",
+      "value": 34500,
+      "final": 41745,
+      "formula": "=C80*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO POLAR LOGO CORAZÓN Y ESPALDA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H80",
+      "value": null,
+      "final": 0,
+      "formula": "=H80*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO POLAR LOGO CORAZÓN, ESPALDA Y MANGA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C81",
+      "value": 36000,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "BUZOS|BUZO POLAR LOGO CORAZÓN, ESPALDA Y MANGA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H81",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "BUZOS|BUZO CANGURO ADULTO DE ALGODÓN 1 LOGO|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C83",
+      "value": 28800,
+      "final": 34848,
+      "formula": "=C83*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO CANGURO ADULTO DE ALGODÓN 1 LOGO|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H83",
+      "value": null,
+      "final": 0,
+      "formula": "=+H83*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO CANGURO ADULTO DE ALGODÓN 2 LOGOS|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C84",
+      "value": 34800,
+      "final": 42108,
+      "formula": "=C84*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO CANGURO ADULTO DE ALGODÓN 2 LOGOS|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H84",
+      "value": null,
+      "final": 0,
+      "formula": "=H84*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO CANGURO ADULTO 3 LOGOS|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C85",
+      "value": 36300,
+      "final": 43923,
+      "formula": "=C85*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO CANGURO ADULTO 3 LOGOS|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H85",
+      "value": null,
+      "final": 0,
+      "formula": "=H85*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO CANGURO NIÑO DE ALGODÓN 1 LOGO|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C87",
+      "value": 24750,
+      "final": 29947.5,
+      "formula": "=C87*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO CANGURO NIÑO DE ALGODÓN 1 LOGO|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H87",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "BUZOS|BUZO CANGURO NIÑO DE ALGODÓN 2 LOGOS|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C88",
+      "value": 30750,
+      "final": 37207.5,
+      "formula": "=C88*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO CANGURO NIÑO DE ALGODÓN 2 LOGOS|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H88",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "BUZOS|BUZO CANGURO NIÑO 3 LOGOS|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C89",
+      "value": 32250,
+      "final": 39022.5,
+      "formula": "=C89*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO CANGURO NIÑO 3 LOGOS|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H89",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "BUZOS|BUZO ACETATO LOGO CORAZÓN|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C91",
+      "value": 51000,
+      "final": 61710,
+      "formula": "=C91*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO ACETATO LOGO CORAZÓN|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H91",
+      "value": null,
+      "final": 0,
+      "formula": "=H91*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO ACETATO LOGO CORAZÓN + ESPALDA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C92",
+      "value": 57000,
+      "final": 68970,
+      "formula": "=C92*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO ACETATO LOGO CORAZÓN + ESPALDA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H92",
+      "value": null,
+      "final": 0,
+      "formula": "=H92*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO ACETATO LOGO CORAZÓN + ESPALDA + MANGA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C93",
+      "value": 58500,
+      "final": 70785,
+      "formula": "=C93*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO ACETATO LOGO CORAZÓN + ESPALDA + MANGA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H93",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "BUZOS|BUZO ACETATO NIÑO LOGO CORAZÓN|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C95",
+      "value": 26700,
+      "final": 32307,
+      "formula": "=C95*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO ACETATO NIÑO LOGO CORAZÓN|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H95",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "BUZOS|BUZO ACETATO NIÑO LOGO CORAZÓN + ESPALDA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C96",
+      "value": 32700,
+      "final": 39567,
+      "formula": "=C96*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO ACETATO NIÑO LOGO CORAZÓN + ESPALDA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H96",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "BUZOS|BUZO ACETATO NIÑO LOGO CORAZÓN + ESPALDA + MANGA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C97",
+      "value": 34200,
+      "final": 41382,
+      "formula": "=C97*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO ACETATO NIÑO LOGO CORAZÓN + ESPALDA + MANGA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H97",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "GORRAS|GORRAS ESTILO TRUCKER|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C99",
+      "value": 9300,
+      "final": 11253,
+      "formula": "=C99*1.21"
+    },
+    {
+      "key": "GORRAS|GORRAS ESTILO TRUCKER|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H99",
+      "value": null,
+      "final": 0,
+      "formula": "=H99*1.21"
+    },
+    {
+      "key": "GORRAS|GORRAS ESTILO VINTAGE|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C100",
+      "value": 10800,
+      "final": 13068,
+      "formula": "=C100*1.21"
+    },
+    {
+      "key": "GORRAS|GORRAS ESTILO VINTAGE|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H100",
+      "value": null,
+      "final": 0,
+      "formula": "=H100*1.21"
+    },
+    {
+      "key": "GORRAS|GORRAS DE GABARDINA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C101",
+      "value": 10800,
+      "final": 13068,
+      "formula": "=C101*1.21"
+    },
+    {
+      "key": "GORRAS|GORRAS DE GABARDINA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H101",
+      "value": null,
+      "final": 0,
+      "formula": "=H101*1.21"
+    },
+    {
+      "key": "PANTALONES|PANTALON DE TRABAJO|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C103",
+      "value": 36000,
+      "final": 43560,
+      "formula": "=C103*1.21"
+    },
+    {
+      "key": "PANTALONES|PANTALON DE TRABAJO|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H103",
+      "value": null,
+      "final": 0,
+      "formula": "=H103*1.21"
+    },
+    {
+      "key": "PANTALONES|PANTALON CARGO|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C104",
+      "value": 57000,
+      "final": 68970,
+      "formula": "=C104*1.21"
+    },
+    {
+      "key": "PANTALONES|PANTALON CARGO|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H104",
+      "value": null,
+      "final": 0,
+      "formula": "=H104*1.21"
+    },
+    {
+      "key": "PANTALONES|PANTALON CARGO ANTIDESGARRO|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C105",
+      "value": 67500,
+      "final": 81675,
+      "formula": "=C105*1.21"
+    },
+    {
+      "key": "PANTALONES|PANTALON CARGO ANTIDESGARRO|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H105",
+      "value": null,
+      "final": 0,
+      "formula": "=H105*1.21"
+    },
+    {
+      "key": "PANTALONES|BERMUDA CARGO ANTIDESGARRO|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C106",
+      "value": 51000,
+      "final": 61710,
+      "formula": "=C106*1.21"
+    },
+    {
+      "key": "PANTALONES|BERMUDA CARGO ANTIDESGARRO|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H106",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "PANTALONES|BOMBACHA DE CAMPO PAMPERO CON LOGO FRENTE|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C107",
+      "value": 42000,
+      "final": 50820,
+      "formula": "=C107*1.21"
+    },
+    {
+      "key": "PANTALONES|BOMBACHA DE CAMPO PAMPERO CON LOGO FRENTE|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H107",
+      "value": null,
+      "final": 0,
+      "formula": "=H107*1.21"
+    },
+    {
+      "key": "COQUEROS|COQUEROS|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C109",
+      "value": 30000,
+      "final": 36300,
+      "formula": "=C109*1.21"
+    },
+    {
+      "key": "COQUEROS|COQUEROS|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H109",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "COQUEROS|DELANTAL TROPICAL MECÁNICO SIN BOLSILLOS|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C111",
+      "value": 13599,
+      "final": 16454.79,
+      "formula": "=C111*1.21"
+    },
+    {
+      "key": "COQUEROS|DELANTAL TROPICAL MECÁNICO SIN BOLSILLOS|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H111",
+      "value": null,
+      "final": 0,
+      "formula": "=H111*1.21"
+    },
+    {
+      "key": "COQUEROS|DELANTAL TROPICAL MECÁNICO CON BOLSILLOS|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C112",
+      "value": 16212,
+      "final": 19616.52,
+      "formula": "=C112*1.21"
+    },
+    {
+      "key": "COQUEROS|DELANTAL TROPICAL MECÁNICO CON BOLSILLOS|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H112",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "COQUEROS|DELANTAL CORTO TROPICAL MECÁNICO CON BOLSILLOS|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C113",
+      "value": 17020,
+      "final": 20594.2,
+      "formula": "=C113*1.21"
+    },
+    {
+      "key": "COQUEROS|DELANTAL CORTO TROPICAL MECÁNICO CON BOLSILLOS|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H113",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "COQUEROS|DELANTAL GABARDINA CON BOLSILLOS|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C115",
+      "value": 21390,
+      "final": 25881.899999999998,
+      "formula": "=C115*1.21"
+    },
+    {
+      "key": "COQUEROS|DELANTAL GABARDINA CON BOLSILLOS|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H115",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "COQUEROS|DELANTAL CORTO GABARDINA CON BOLSILLOS|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C116",
+      "value": 19920,
+      "final": 24103.2,
+      "formula": "=C116*1.21"
+    },
+    {
+      "key": "COQUEROS|DELANTAL CORTO GABARDINA CON BOLSILLOS|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H116",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "COQUEROS|BANDANA TROPICAL MECÁNICO|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C118",
+      "value": 10723,
+      "final": 12974.83,
+      "formula": "=C118*1.21"
+    },
+    {
+      "key": "COQUEROS|BANDANA TROPICAL MECÁNICO|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H118",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "COQUEROS|BANDANA GABARDINA|BORDADO|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "C119",
+      "value": 12906,
+      "final": 15616.26,
+      "formula": "=C119*1.21"
+    },
+    {
+      "key": "COQUEROS|BANDANA GABARDINA|BORDADO|MINORISTA",
+      "sheet": "LISTA DE PRECIOS BORDADO",
+      "cell": "H119",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "REMERAS|REMERA ALGODÓN ADULTO AL CORAZÓN|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C3",
+      "value": 12900,
+      "final": 15609,
+      "formula": "=C3*1.21"
+    },
+    {
+      "key": "REMERAS|REMERA ALGODÓN ADULTO AL CORAZÓN|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H3",
+      "value": null,
+      "final": 0,
+      "formula": "=H3*1.21"
+    },
+    {
+      "key": "REMERAS|REMERA ALGODÓN ADULTO CORAZÓN Y ESPALDA|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C4",
+      "value": 13500,
+      "final": 16335,
+      "formula": "=C4*1.21"
+    },
+    {
+      "key": "REMERAS|REMERA ALGODÓN ADULTO CORAZÓN Y ESPALDA|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H4",
+      "value": null,
+      "final": 0,
+      "formula": "=H4*1.21"
+    },
+    {
+      "key": "REMERAS|REMERA ALGODÓN ADULTO CORAZÓN + ESPALDA + MANGA|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C5",
+      "value": 13650,
+      "final": 16516.5,
+      "formula": "=C5*1.21"
+    },
+    {
+      "key": "REMERAS|REMERA ALGODÓN ADULTO CORAZÓN + ESPALDA + MANGA|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H5",
+      "value": null,
+      "final": 0,
+      "formula": "=H5*1.21"
+    },
+    {
+      "key": "REMERAS|REMERA ALGODÓN NIÑO AL CORAZÓN|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C7",
+      "value": 9300,
+      "final": 11253,
+      "formula": "=C7*1.21"
+    },
+    {
+      "key": "REMERAS|REMERA ALGODÓN NIÑO AL CORAZÓN|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H7",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "REMERAS|REMERA ALGODÓN NIÑO CORAZÓN Y ESPALDA|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C8",
+      "value": 9900,
+      "final": 11979,
+      "formula": "=C8*1.21"
+    },
+    {
+      "key": "REMERAS|REMERA ALGODÓN NIÑO CORAZÓN Y ESPALDA|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H8",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "REMERAS|REMERA ALGODÓN NIÑO CORAZÓN + ESPALDA + MANGA|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C9",
+      "value": 10050,
+      "final": 12160.5,
+      "formula": "=C9*1.21"
+    },
+    {
+      "key": "REMERAS|REMERA ALGODÓN NIÑO CORAZÓN + ESPALDA + MANGA|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H9",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "CHOMBAS|CHOMBA ALGODÓN ADULTO AL CORAZÓN|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C11",
+      "value": 19050,
+      "final": 23050.5,
+      "formula": "=C11*1.21"
+    },
+    {
+      "key": "CHOMBAS|CHOMBA ALGODÓN ADULTO AL CORAZÓN|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H11",
+      "value": 0,
+      "final": 0,
+      "formula": "=H11*1.21"
+    },
+    {
+      "key": "CHOMBAS|CHOMBA ALGODÓN ADULTO AL CORAZÓN Y ESPALDA|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C12",
+      "value": 19650,
+      "final": 23776.5,
+      "formula": "=C12*1.21"
+    },
+    {
+      "key": "CHOMBAS|CHOMBA ALGODÓN ADULTO AL CORAZÓN Y ESPALDA|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H12",
+      "value": 0,
+      "final": 0,
+      "formula": "=H12*1.21"
+    },
+    {
+      "key": "CHOMBAS|CHOMBA ALGODÓN ADULTO CORAZÓN, ESPALDA Y MANGA|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C13",
+      "value": 19800,
+      "final": 23958,
+      "formula": "=C13*1.21"
+    },
+    {
+      "key": "CHOMBAS|CHOMBA ALGODÓN ADULTO CORAZÓN, ESPALDA Y MANGA|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H13",
+      "value": null,
+      "final": 0,
+      "formula": "=H13*1.21"
+    },
+    {
+      "key": "CHOMBAS|CHOMBA ALGODÓN NIÑO AL CORAZÓN|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C15",
+      "value": null,
+      "final": 0,
+      "formula": "=C15*1.21"
+    },
+    {
+      "key": "CHOMBAS|CHOMBA ALGODÓN NIÑO AL CORAZÓN|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H15",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "CHOMBAS|CHOMBA ALGODÓN NIÑO AL CORAZÓN Y ESPALDA|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C16",
+      "value": null,
+      "final": 0,
+      "formula": "=C16*1.21"
+    },
+    {
+      "key": "CHOMBAS|CHOMBA ALGODÓN NIÑO AL CORAZÓN Y ESPALDA|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H16",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "CHOMBAS|CHOMBA ALGODÓN NIÑO CORAZÓN, ESPALDA Y MANGA|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C17",
+      "value": null,
+      "final": 0,
+      "formula": "=C17*1.21"
+    },
+    {
+      "key": "CHOMBAS|CHOMBA ALGODÓN NIÑO CORAZÓN, ESPALDA Y MANGA|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H17",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "CHOMBAS|CHOMBA PIQUÉ AL CORAZÓN|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C19",
+      "value": 23550,
+      "final": 28495.5,
+      "formula": "=C19*1.21"
+    },
+    {
+      "key": "CHOMBAS|CHOMBA PIQUÉ AL CORAZÓN|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H19",
+      "value": null,
+      "final": 0,
+      "formula": "=H19*1.21"
+    },
+    {
+      "key": "CHOMBAS|CHOMBA PIQUÉ AL CORAZÓN Y ESPALDA|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C20",
+      "value": 24150,
+      "final": 29221.5,
+      "formula": "=C20*1.21"
+    },
+    {
+      "key": "CHOMBAS|CHOMBA PIQUÉ AL CORAZÓN Y ESPALDA|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H20",
+      "value": null,
+      "final": 0,
+      "formula": "=H20*1.21"
+    },
+    {
+      "key": "CHOMBAS|CHOMBA PIQUÉ CORAZÓN, ESPALDA Y MANGA|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C21",
+      "value": 24300,
+      "final": 29403,
+      "formula": "=C21*1.21"
+    },
+    {
+      "key": "CHOMBAS|CHOMBA PIQUÉ CORAZÓN, ESPALDA Y MANGA|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H21",
+      "value": null,
+      "final": 0,
+      "formula": "=H21*1.21"
+    },
+    {
+      "key": "CHOMBAS|CHOMBA PIQUÉ NIÑO AL CORAZÓN|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C23",
+      "value": 19800,
+      "final": 23958,
+      "formula": "=C23*1.21"
+    },
+    {
+      "key": "CHOMBAS|CHOMBA PIQUÉ NIÑO AL CORAZÓN|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H23",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "CHOMBAS|CHOMBA PIQUÉ NIÑO AL CORAZÓN Y ESPALDA|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C24",
+      "value": 20400,
+      "final": 24684,
+      "formula": "=C24*1.21"
+    },
+    {
+      "key": "CHOMBAS|CHOMBA PIQUÉ NIÑO AL CORAZÓN Y ESPALDA|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H24",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "CHOMBAS|CHOMBA PIQUÉ NIÑO CORAZÓN, ESPALDA Y MANGA|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C25",
+      "value": 20550,
+      "final": 24865.5,
+      "formula": "=C25*1.21"
+    },
+    {
+      "key": "CHOMBAS|CHOMBA PIQUÉ NIÑO CORAZÓN, ESPALDA Y MANGA|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H25",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "CAMPERAS|CAMPERAS NEOPRENO AL CORAZÓN|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C27",
+      "value": 46800,
+      "final": 56628,
+      "formula": "=C27*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERAS NEOPRENO AL CORAZÓN|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H27",
+      "value": null,
+      "final": 0,
+      "formula": "=H27*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERAS NEOPRENO AL CORAZÓN Y ESPALDA|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C28",
+      "value": 47400,
+      "final": 57354,
+      "formula": "=C28*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERAS NEOPRENO AL CORAZÓN Y ESPALDA|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H28",
+      "value": null,
+      "final": 0,
+      "formula": "=H28*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERAS NEOPRENO AL CORAZÓN, ESPALDA Y MANGA|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C29",
+      "value": 47550,
+      "final": 57535.5,
+      "formula": "=C29*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERAS NEOPRENO AL CORAZÓN, ESPALDA Y MANGA|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H29",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "CAMPERAS|CAMPERAS TRUCKER AL CORAZÓN|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C31",
+      "value": 51300,
+      "final": 62073,
+      "formula": "=C31*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERAS TRUCKER AL CORAZÓN|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H31",
+      "value": null,
+      "final": 0,
+      "formula": "=H31*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERAS TRUCKER AL CORAZÓN Y ESPALDA|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C32",
+      "value": 51900,
+      "final": 62799,
+      "formula": "=C32*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERAS TRUCKER AL CORAZÓN Y ESPALDA|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H32",
+      "value": null,
+      "final": 0,
+      "formula": "=H32*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERAS TRUCKER AL CORAZÓN, ESPALDA Y MANGA|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C33",
+      "value": 52050,
+      "final": 62980.5,
+      "formula": "=C33*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERAS TRUCKER AL CORAZÓN, ESPALDA Y MANGA|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H33",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO ACETATO LOGO AL CORAZÓN|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C35",
+      "value": 48300,
+      "final": 58443,
+      "formula": "=C35*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO ACETATO LOGO AL CORAZÓN|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H35",
+      "value": null,
+      "final": 0,
+      "formula": "=H35*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO ACETATO LOGO AL CORAZÓN Y ESPALDA|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C36",
+      "value": 48900,
+      "final": 59169,
+      "formula": "=C36*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO ACETATO LOGO AL CORAZÓN Y ESPALDA|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H36",
+      "value": null,
+      "final": 0,
+      "formula": "=H36*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO ACETATO LOGO AL CORAZÓN, ESPALDA Y MANGA|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C37",
+      "value": 49050,
+      "final": 59350.5,
+      "formula": "=C37*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO ACETATO LOGO AL CORAZÓN, ESPALDA Y MANGA|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H37",
+      "value": null,
+      "final": 0,
+      "formula": "=H37*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO NIÑO ACETATO LOGO AL CORAZÓN|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C39",
+      "value": null,
+      "final": 0,
+      "formula": "=C39*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO NIÑO ACETATO LOGO AL CORAZÓN|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H39",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO NIÑO ACETATO LOGO AL CORAZÓN Y ESPALDA|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C40",
+      "value": null,
+      "final": 0,
+      "formula": "=C40*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO NIÑO ACETATO LOGO AL CORAZÓN Y ESPALDA|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H40",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO NIÑO ACETATO LOGO AL CORAZÓN, ESPALDA Y MANGA|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C41",
+      "value": null,
+      "final": 0,
+      "formula": "=C41*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO NIÑO ACETATO LOGO AL CORAZÓN, ESPALDA Y MANGA|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H41",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO ALGODÓN CON LOGO AL CORAZÓN|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C43",
+      "value": 29550,
+      "final": 35755.5,
+      "formula": "=C43*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO ALGODÓN CON LOGO AL CORAZÓN|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H43",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO ALGODÓN CON LOGO AL CORAZÓN Y ESPALDA|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C44",
+      "value": 30150,
+      "final": 36481.5,
+      "formula": "=C44*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO ALGODÓN CON LOGO AL CORAZÓN Y ESPALDA|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H44",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO ALGODÓN CON LOGO AL CORAZÓN, ESPALDA Y MANGA|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C45",
+      "value": 30300,
+      "final": 36663,
+      "formula": "=C45*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO ALGODÓN CON LOGO AL CORAZÓN, ESPALDA Y MANGA|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H45",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO NIÑO ALGODÓN CON LOGO AL CORAZÓN|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C47",
+      "value": null,
+      "final": 0,
+      "formula": "=C47*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO NIÑO ALGODÓN CON LOGO AL CORAZÓN|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H47",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO NIÑO ALGODÓN CON LOGO AL CORAZÓN Y ESPALDA|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C48",
+      "value": null,
+      "final": 0,
+      "formula": "=C48*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO NIÑO ALGODÓN CON LOGO AL CORAZÓN Y ESPALDA|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H48",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO NIÑO ALGODÓN CON LOGO AL CORAZÓN, ESPALDA Y MANGA|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C49",
+      "value": null,
+      "final": 0,
+      "formula": "=C49*1.21"
+    },
+    {
+      "key": "CAMPERAS|CAMPERA CANGURO NIÑO ALGODÓN CON LOGO AL CORAZÓN, ESPALDA Y MANGA|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H49",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "BUZOS|BUZO ALGODÓN ADULTO CUELLO REDONDO AL CORAZÓN|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C51",
+      "value": 24300,
+      "final": 29403,
+      "formula": "=C51*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO ALGODÓN ADULTO CUELLO REDONDO AL CORAZÓN|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H51",
+      "value": null,
+      "final": 0,
+      "formula": "=H51*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO ALGODÓN ADULTO CUELLO REDONDO AL CORAZÓN Y ESPALDA|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C52",
+      "value": 24900,
+      "final": 30129,
+      "formula": "=C52*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO ALGODÓN ADULTO CUELLO REDONDO AL CORAZÓN Y ESPALDA|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H52",
+      "value": null,
+      "final": 0,
+      "formula": "=H52*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO ALGODÓN ADULTO CUELLO REDONDO CORAZÓN, ESPALDA Y MANGA|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C53",
+      "value": 25050,
+      "final": 30310.5,
+      "formula": "=C53*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO ALGODÓN ADULTO CUELLO REDONDO CORAZÓN, ESPALDA Y MANGA|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H53",
+      "value": null,
+      "final": 0,
+      "formula": "=H53*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO ALGODÓN NIÑO CUELLO REDONDO AL CORAZÓN|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C55",
+      "value": null,
+      "final": 0,
+      "formula": "=C55*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO ALGODÓN NIÑO CUELLO REDONDO AL CORAZÓN|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H55",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "BUZOS|BUZO ALGODÓN NIÑO CUELLO REDONDO AL CORAZÓN Y ESPALDA|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C56",
+      "value": null,
+      "final": 0,
+      "formula": "=C56*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO ALGODÓN NIÑO CUELLO REDONDO AL CORAZÓN Y ESPALDA|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H56",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "BUZOS|BUZO ALGODÓN NIÑO CUELLO REDONDO CORAZÓN, ESPALDA Y MANGA|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C57",
+      "value": null,
+      "final": 0,
+      "formula": "=C57*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO ALGODÓN NIÑO CUELLO REDONDO CORAZÓN, ESPALDA Y MANGA|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H57",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "BUZOS|BUZO CANGURO ADULTO DE ALGODÓN 1 LOGO|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C59",
+      "value": 26100,
+      "final": 31581,
+      "formula": "=C59*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO CANGURO ADULTO DE ALGODÓN 1 LOGO|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H59",
+      "value": null,
+      "final": 0,
+      "formula": "=+H59*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO CANGURO ADULTO DE ALGODÓN 2 LOGOS|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C60",
+      "value": 26700,
+      "final": 32307,
+      "formula": "=C60*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO CANGURO ADULTO DE ALGODÓN 2 LOGOS|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H60",
+      "value": null,
+      "final": 0,
+      "formula": "=H60*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO CANGURO ADULTO 3 LOGOS|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C61",
+      "value": 26850,
+      "final": 32488.5,
+      "formula": "=C61*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO CANGURO ADULTO 3 LOGOS|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H61",
+      "value": null,
+      "final": 0,
+      "formula": "=H61*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO CANGURO NIÑO DE ALGODÓN 1 LOGO|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C63",
+      "value": 22050,
+      "final": 26680.5,
+      "formula": "=C63*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO CANGURO NIÑO DE ALGODÓN 1 LOGO|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H63",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "BUZOS|BUZO CANGURO NIÑO DE ALGODÓN 2 LOGOS|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C64",
+      "value": 22650,
+      "final": 27406.5,
+      "formula": "=C64*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO CANGURO NIÑO DE ALGODÓN 2 LOGOS|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H64",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "BUZOS|BUZO CANGURO NIÑO 3 LOGOS|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C65",
+      "value": 22800,
+      "final": 27588,
+      "formula": "=C65*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO CANGURO NIÑO 3 LOGOS|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H65",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "BUZOS|BUZO ACETATO LOGO CORAZÓN|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C67",
+      "value": null,
+      "final": 0,
+      "formula": "=C67*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO ACETATO LOGO CORAZÓN|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H67",
+      "value": null,
+      "final": 0,
+      "formula": "=H67*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO ACETATO LOGO CORAZÓN + ESPALDA|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C68",
+      "value": null,
+      "final": 0,
+      "formula": "=C68*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO ACETATO LOGO CORAZÓN + ESPALDA|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H68",
+      "value": null,
+      "final": 0,
+      "formula": "=H68*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO ACETATO LOGO CORAZÓN + ESPALDA + MANGA|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C69",
+      "value": null,
+      "final": 0,
+      "formula": "=C69*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO ACETATO LOGO CORAZÓN + ESPALDA + MANGA|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H69",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "BUZOS|BUZO ACETATO NIÑO LOGO CORAZÓN|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C71",
+      "value": null,
+      "final": 0,
+      "formula": "=C71*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO ACETATO NIÑO LOGO CORAZÓN|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H71",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "BUZOS|BUZO ACETATO NIÑO LOGO CORAZÓN + ESPALDA|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C72",
+      "value": null,
+      "final": 0,
+      "formula": "=C72*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO ACETATO NIÑO LOGO CORAZÓN + ESPALDA|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H72",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "BUZOS|BUZO ACETATO NIÑO LOGO CORAZÓN + ESPALDA + MANGA|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C73",
+      "value": null,
+      "final": 0,
+      "formula": "=C73*1.21"
+    },
+    {
+      "key": "BUZOS|BUZO ACETATO NIÑO LOGO CORAZÓN + ESPALDA + MANGA|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H73",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "GORRAS|GORRAS ESTILO TRUCKER|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C75",
+      "value": 6600,
+      "final": 7986,
+      "formula": "=C75*1.21"
+    },
+    {
+      "key": "GORRAS|GORRAS ESTILO TRUCKER|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H75",
+      "value": null,
+      "final": 0,
+      "formula": "=H75*1.21"
+    },
+    {
+      "key": "GORRAS|GORRAS ESTILO VINTAGE|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C76",
+      "value": 8100,
+      "final": 9801,
+      "formula": "=C76*1.21"
+    },
+    {
+      "key": "GORRAS|GORRAS ESTILO VINTAGE|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H76",
+      "value": null,
+      "final": 0,
+      "formula": "=H76*1.21"
+    },
+    {
+      "key": "GORRAS|GORRAS DE GABARDINA|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C77",
+      "value": 8100,
+      "final": 9801,
+      "formula": "=C77*1.21"
+    },
+    {
+      "key": "GORRAS|GORRAS DE GABARDINA|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H77",
+      "value": null,
+      "final": 0,
+      "formula": "=H77*1.21"
+    },
+    {
+      "key": "PANTALONES|PANTALON DE TRABAJO|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C79",
+      "value": 33300,
+      "final": 40293,
+      "formula": "=C79*1.21"
+    },
+    {
+      "key": "PANTALONES|PANTALON DE TRABAJO|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H79",
+      "value": null,
+      "final": 0,
+      "formula": "=H79*1.21"
+    },
+    {
+      "key": "PANTALONES|PANTALON CARGO|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C80",
+      "value": 54300,
+      "final": 65703,
+      "formula": "=C80*1.21"
+    },
+    {
+      "key": "PANTALONES|PANTALON CARGO|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H80",
+      "value": null,
+      "final": 0,
+      "formula": "=H80*1.21"
+    },
+    {
+      "key": "PANTALONES|PANTALON CARGO ANTIDESGARRO|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C81",
+      "value": 64800,
+      "final": 78408,
+      "formula": "=C81*1.21"
+    },
+    {
+      "key": "PANTALONES|PANTALON CARGO ANTIDESGARRO|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H81",
+      "value": null,
+      "final": 0,
+      "formula": "=H81*1.21"
+    },
+    {
+      "key": "PANTALONES|BERMUDA CARGO ANTIDESGARRO|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C82",
+      "value": 48300,
+      "final": 58443,
+      "formula": "=C82*1.21"
+    },
+    {
+      "key": "PANTALONES|BERMUDA CARGO ANTIDESGARRO|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H82",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "PANTALONES|BOMBACHA DE CAMPO PAMPERO CON LOGO FRENTE|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C83",
+      "value": 39300,
+      "final": 47553,
+      "formula": "=C83*1.21"
+    },
+    {
+      "key": "PANTALONES|BOMBACHA DE CAMPO PAMPERO CON LOGO FRENTE|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H83",
+      "value": null,
+      "final": 0,
+      "formula": "=H83*1.21"
+    },
+    {
+      "key": "COQUEROS|DELANTAL TROPICAL MECÁNICO SIN BOLSILLOS|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C85",
+      "value": 10899,
+      "final": 13187.789999999999,
+      "formula": "=C85*1.21"
+    },
+    {
+      "key": "COQUEROS|DELANTAL TROPICAL MECÁNICO SIN BOLSILLOS|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H85",
+      "value": 30000,
+      "final": 36300,
+      "formula": "=H85*1.21"
+    },
+    {
+      "key": "COQUEROS|DELANTAL TROPICAL MECÁNICO CON BOLSILLOS|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C86",
+      "value": 13512,
+      "final": 16349.519999999999,
+      "formula": "=C86*1.21"
+    },
+    {
+      "key": "COQUEROS|DELANTAL TROPICAL MECÁNICO CON BOLSILLOS|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H86",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "COQUEROS|DELANTAL CORTO TROPICAL MECÁNICO CON BOLSILLOS|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C87",
+      "value": 11036,
+      "final": 13353.56,
+      "formula": "=C87*1.21"
+    },
+    {
+      "key": "COQUEROS|DELANTAL CORTO TROPICAL MECÁNICO CON BOLSILLOS|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H87",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "COQUEROS|DELANTAL GABARDINA CON BOLSILLOS|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C89",
+      "value": 18690,
+      "final": 22614.899999999998,
+      "formula": "=C89*1.21"
+    },
+    {
+      "key": "COQUEROS|DELANTAL GABARDINA CON BOLSILLOS|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H89",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "COQUEROS|DELANTAL CORTO GABARDINA CON BOLSILLOS|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C90",
+      "value": 17247,
+      "final": 20868.87,
+      "formula": "=C90*1.21"
+    },
+    {
+      "key": "COQUEROS|DELANTAL CORTO GABARDINA CON BOLSILLOS|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H90",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "COQUEROS|BANDANA TROPICAL MECÁNICO|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C92",
+      "value": 8024,
+      "final": 9709.039999999999,
+      "formula": "=C92*1.21"
+    },
+    {
+      "key": "COQUEROS|BANDANA TROPICAL MECÁNICO|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H92",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "COQUEROS|BANDANA GABARDINA|DTF|MAYORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "C93",
+      "value": 10206,
+      "final": 12349.26,
+      "formula": "=C93*1.21"
+    },
+    {
+      "key": "COQUEROS|BANDANA GABARDINA|DTF|MINORISTA",
+      "sheet": "LISTA DE PRECIOS DTF",
+      "cell": "H93",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "PRODUCTOS LISOS|CHALECO INFLABLE|LISO|UNITARIO",
+      "sheet": "LISTA DE PRECIOS LISO",
+      "cell": "C2",
+      "value": 15000,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "PRODUCTOS LISOS|CAMPERA INFLABLE|LISO|UNITARIO",
+      "sheet": "LISTA DE PRECIOS LISO",
+      "cell": "C3",
+      "value": 18000,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "PRODUCTOS LISOS|REMERA ADULTO|LISO|UNITARIO",
+      "sheet": "LISTA DE PRECIOS LISO",
+      "cell": "C4",
+      "value": 6400,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "PRODUCTOS LISOS|REMERA NIÑO|LISO|UNITARIO",
+      "sheet": "LISTA DE PRECIOS LISO",
+      "cell": "C5",
+      "value": 4000,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "PRODUCTOS LISOS|CHOMBA ALGODÓN ADULTO|LISO|UNITARIO",
+      "sheet": "LISTA DE PRECIOS LISO",
+      "cell": "C6",
+      "value": 10500,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "PRODUCTOS LISOS|CHOMBA PIQUÉ ADULTO|LISO|UNITARIO",
+      "sheet": "LISTA DE PRECIOS LISO",
+      "cell": "C7",
+      "value": 13500,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "PRODUCTOS LISOS|CHOMBA ALGODÓN NIÑO|LISO|UNITARIO",
+      "sheet": "LISTA DE PRECIOS LISO",
+      "cell": "C8",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "PRODUCTOS LISOS|CHOMBA PIQUÉ NIÑO|LISO|UNITARIO",
+      "sheet": "LISTA DE PRECIOS LISO",
+      "cell": "C9",
+      "value": 11000,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "PRODUCTOS LISOS|CAMPERA ACETATO|LISO|UNITARIO",
+      "sheet": "LISTA DE PRECIOS LISO",
+      "cell": "C10",
+      "value": 30000,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "PRODUCTOS LISOS|BUZO ACETATO|LISO|UNITARIO",
+      "sheet": "LISTA DE PRECIOS LISO",
+      "cell": "C11",
+      "value": 29000,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "PRODUCTOS LISOS|CAMPERA ACETATO NIÑO|LISO|UNITARIO",
+      "sheet": "LISTA DE PRECIOS LISO",
+      "cell": "C12",
+      "value": 22800,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "PRODUCTOS LISOS|BUZO ACETATO NIÑO|LISO|UNITARIO",
+      "sheet": "LISTA DE PRECIOS LISO",
+      "cell": "C13",
+      "value": 15000,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "PRODUCTOS LISOS|CAMPERA POLAR|LISO|UNITARIO",
+      "sheet": "LISTA DE PRECIOS LISO",
+      "cell": "C14",
+      "value": 15000,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "PRODUCTOS LISOS|BUZO POLAR|LISO|UNITARIO",
+      "sheet": "LISTA DE PRECIOS LISO",
+      "cell": "C15",
+      "value": 13000,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "PRODUCTOS LISOS|GORRA TRUCKER|LISO|UNITARIO",
+      "sheet": "LISTA DE PRECIOS LISO",
+      "cell": "C16",
+      "value": 2200,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "PRODUCTOS LISOS|GORRA VINTAGE Y GABARDINA|LISO|UNITARIO",
+      "sheet": "LISTA DE PRECIOS LISO",
+      "cell": "C17",
+      "value": 3200,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "PRODUCTOS LISOS|CAMPERA CANGURO DE ALGODÓN ADULTO|LISO|UNITARIO",
+      "sheet": "LISTA DE PRECIOS LISO",
+      "cell": "C18",
+      "value": 17500,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "PRODUCTOS LISOS|CAMPERA CANGURO DE ALGODÓN DE NIÑO|LISO|UNITARIO",
+      "sheet": "LISTA DE PRECIOS LISO",
+      "cell": "C19",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "PRODUCTOS LISOS|BUZO CUELLO REDONDO ADULTO|LISO|UNITARIO",
+      "sheet": "LISTA DE PRECIOS LISO",
+      "cell": "C20",
+      "value": 14000,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "PRODUCTOS LISOS|BUZO CUELLO REDONDO NIÑO|LISO|UNITARIO",
+      "sheet": "LISTA DE PRECIOS LISO",
+      "cell": "C21",
+      "value": null,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "PRODUCTOS LISOS|BUZO CANGURO ADULTO|LISO|UNITARIO",
+      "sheet": "LISTA DE PRECIOS LISO",
+      "cell": "C22",
+      "value": 15200,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "PRODUCTOS LISOS|BUZO CANGURO NIÑO|LISO|UNITARIO",
+      "sheet": "LISTA DE PRECIOS LISO",
+      "cell": "C23",
+      "value": 12500,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "PRODUCTOS LISOS|PANTALON DE TRABAJO|LISO|UNITARIO",
+      "sheet": "LISTA DE PRECIOS LISO",
+      "cell": "C24",
+      "value": 20000,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "PRODUCTOS LISOS|PANTALÓN CARGO|LISO|UNITARIO",
+      "sheet": "LISTA DE PRECIOS LISO",
+      "cell": "C25",
+      "value": 34000,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "PRODUCTOS LISOS|PANTALÓN ANTIDESGARRO|LISO|UNITARIO",
+      "sheet": "LISTA DE PRECIOS LISO",
+      "cell": "C26",
+      "value": 41000,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "PRODUCTOS LISOS|BOMBACHA DE CAMPO|LISO|UNITARIO",
+      "sheet": "LISTA DE PRECIOS LISO",
+      "cell": "C27",
+      "value": 24000,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "PRODUCTOS LISOS|BERMUDA ANTIDESGARRO|LISO|UNITARIO",
+      "sheet": "LISTA DE PRECIOS LISO",
+      "cell": "C28",
+      "value": 30000,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "PRODUCTOS LISOS|DELANTAL TROPICAL MECANICO SIN BOLSILLOS|LISO|UNITARIO",
+      "sheet": "LISTA DE PRECIOS LISO",
+      "cell": "C29",
+      "value": 5066,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "PRODUCTOS LISOS|DELANTAL CORTO TROPICAL MECÁNICO|LISO|UNITARIO",
+      "sheet": "LISTA DE PRECIOS LISO",
+      "cell": "C30",
+      "value": 5157,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "PRODUCTOS LISOS|DELANTAL TROPICAL MECANICO CON BOLSILLOS|LISO|UNITARIO",
+      "sheet": "LISTA DE PRECIOS LISO",
+      "cell": "C31",
+      "value": 6808,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "PRODUCTOS LISOS|DELANTAL GABARDINA CON BOLSILLOS|LISO|UNITARIO",
+      "sheet": "LISTA DE PRECIOS LISO",
+      "cell": "C32",
+      "value": 10260,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "PRODUCTOS LISOS|DELANTAL CORTO GABARDINA CON BOLSILLOS|LISO|UNITARIO",
+      "sheet": "LISTA DE PRECIOS LISO",
+      "cell": "C33",
+      "value": 9298,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "PRODUCTOS LISOS|BANDANA TROPICAL MECÁNICO|LISO|UNITARIO",
+      "sheet": "LISTA DE PRECIOS LISO",
+      "cell": "C34",
+      "value": 3149,
+      "final": null,
+      "formula": null
+    },
+    {
+      "key": "PRODUCTOS LISOS|BANDANA GABARDINA|LISO|UNITARIO",
+      "sheet": "LISTA DE PRECIOS LISO",
+      "cell": "C35",
+      "value": 4604,
+      "final": null,
+      "formula": null
+    }
+  ]
+}

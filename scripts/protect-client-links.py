@@ -1,0 +1,7 @@
+from pathlib import Path
+p=Path('electron-main.cjs');s=p.read_text(encoding='utf-8');a=s.index("  'clientes:crear'");b=s.index("  'lista-precios:obtener'",a);part=s[a:b];needle='    const result =\n';guard="""    const { normalized } = require('./client-links.cjs')
+    const duplicate = db.prepare('SELECT id, nombre, empresa FROM clientes').all().find(c =>
+      String(c.id) !== String(cliente.id || '') && normalized(c.nombre) === normalized(cliente.nombre) && normalized(c.empresa) === normalized(cliente.empresa))
+    if (duplicate) throw new Error('Ya existe ese cliente con esa empresa. Seleccionalo desde la lista.')
+""";x=part.index("  'clientes:eliminar'");before=part[:x].replace(needle,guard+needle);after=part[x:];after=after.replace(needle,"    if (db.prepare('SELECT id FROM ventas WHERE cliente_id=? LIMIT 1').get(id)) throw new Error('Este cliente tiene ventas asociadas. Conservá su ficha para mantener el historial.')\n\n"+needle,1);s=s[:a]+before+after+s[b:];p.write_text(s,encoding='utf-8')
+p=Path('scripts/test-database-prices.cjs');s=p.read_text(encoding='utf-8').replace("name === './price-seed.cjs' ? require('../price-seed.cjs') : require(name)", "name === './price-seed.cjs' ? require('../price-seed.cjs') : name === './client-links.cjs' ? require('../client-links.cjs') : require(name)");s=s.replace('getDatabase: () => db })', "getDatabase: () => db, require: require('module').createRequire(path.resolve('electron-main.cjs')) })");s=s.replace('get().n, 2)', 'get().n, 3)');p.write_text(s,encoding='utf-8')

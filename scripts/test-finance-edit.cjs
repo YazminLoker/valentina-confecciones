@@ -1,0 +1,16 @@
+const fs=require('fs'),path=require('path'),vm=require('vm'),assert=require('assert/strict'),rr=require('module').createRequire(path.resolve('database.cjs'))
+const dir=path.resolve('backups/finance-edit-test-'+Date.now());fs.mkdirSync(dir,{recursive:true})
+const m={exports:{}};vm.runInNewContext(fs.readFileSync('database.cjs','utf8'),{module:m,console:{log(){}},require:n=>n==='electron'?{app:{getPath:()=>dir}}:rr(n)})
+let db=m.exports.initDatabase();const handlers={},source=fs.readFileSync('electron-main.cjs','utf8')
+const start=source.lastIndexOf('ipcMain.handle(',source.indexOf("'movimientos:obtener'")),end=source.lastIndexOf('ipcMain.handle(',source.indexOf("'clientes:obtener'"))
+vm.runInNewContext(source.slice(start,end),{ipcMain:{handle:(n,f)=>handlers[n]=f},getDatabase:()=>db})
+const original={fecha:'2026-09-07',tipo:'Egreso',concepto:'Honorarios',categoria:'Anterior',metodo_pago:'Anterior',monto:63,descripcion:''}
+const {id}=handlers['movimientos:crear']({},original)
+const edited={...original,id,fecha:'2026-09-08',tipo:'Ingreso',concepto:' Cobro corregido ',categoria:'Cobros',metodo_pago:'Efectivo',monto:123.45,descripcion:'Editado'}
+handlers['movimientos:actualizar']({},edited)
+let rows=handlers['movimientos:obtener']();assert.equal(rows.length,1);assert.equal(rows[0].id,id)
+for(const [key,value] of Object.entries(edited)) assert.equal(rows[0][key],key==='concepto'?value.trim():value)
+assert.throws(()=>handlers['movimientos:actualizar']({},{...edited,monto:-1}))
+assert.throws(()=>handlers['movimientos:actualizar']({},{...edited,id:99999}))
+m.exports.closeDatabase();db=m.exports.initDatabase();rows=handlers['movimientos:obtener']();assert.equal(rows.length,1);assert.equal(rows[0].monto,123.45);assert.equal(rows[0].tipo,'Ingreso')
+m.exports.closeDatabase();console.log('PASS: edits all fields in place, changes income/expense type, rejects invalid updates, persists after restart without duplicate records.')

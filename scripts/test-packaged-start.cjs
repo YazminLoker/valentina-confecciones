@@ -1,0 +1,12 @@
+const fs=require('fs'),path=require('path'),vm=require('vm'),assert=require('assert/strict')
+const archive=path.resolve('release/cliente-1.0.3/win-unpacked/resources/app.asar')
+const rr=require('module').createRequire(path.join(archive,'database.cjs')),dir=path.resolve('backups/packaged-first-start-'+Date.now());fs.mkdirSync(dir,{recursive:true})
+const m={exports:{}}
+vm.runInNewContext(fs.readFileSync(path.join(archive,'database.cjs'),'utf8'),{module:m,console:{log(){}},require:n=>n==='electron'?{app:{getPath:()=>dir}}:rr(n)})
+let db=m.exports.initDatabase()
+for(const table of ['ventas','clientes','movimientos'])assert.equal(db.prepare('SELECT COUNT(*) n FROM '+table).get().n,0)
+assert(db.prepare('SELECT precios_json FROM lista_precios_config').get())
+assert.equal(db.prepare('SELECT COUNT(*) n FROM usuarios WHERE password_hash IS NOT NULL').get().n,0)
+db.prepare("INSERT INTO movimientos(fecha,tipo,concepto,monto) VALUES ('2026-09-07','Ingreso','Persistir instalado',42)").run()
+m.exports.closeDatabase();db=m.exports.initDatabase();assert.equal(db.prepare('SELECT monto FROM movimientos').get().monto,42);m.exports.closeDatabase()
+console.log('PASS: packaged Electron and SQLite initialize clean customer data, include prices, request administrator setup and preserve changes on restart.')

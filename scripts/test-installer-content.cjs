@@ -1,0 +1,8 @@
+const fs=require('fs'),path=require('path'),assert=require('assert/strict'),crypto=require('crypto')
+const asar=require('@electron/asar')
+const archive=path.resolve('release/cliente-1.0.3/win-unpacked/resources/app.asar')
+const files=asar.listPackage(archive)
+assert(!files.some(f=>/\.(db|sqlite|xlsx)$/i.test(f)||/^[/\\](backups|scripts|release)[/\\]/.test(f)))
+for(const file of ['database.cjs','electron-main.cjs','auth.cjs','shared-options.cjs','client-links.cjs','price-seed.cjs','preload.cjs','data/precios-iniciales.json']) assert.equal(crypto.createHash('sha256').update(asar.extractFile(archive,file)).digest('hex'),crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex'),file)
+assert.equal(JSON.parse(asar.extractFile(archive,'package.json')).version,'1.0.3')
+console.log('PASS: packaged source matches verified files; version 1.0.3; no personal databases, spreadsheets, backups or test scripts in installer app archive.')

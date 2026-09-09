@@ -1,0 +1,89 @@
+{
+  "name": "valentina-confecciones-desktop",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k \"vite --host 127.0.0.1 --port 5173\" \"wait-on http://127.0.0.1:5173 && electron .\"",
+    "build": "vite build",
+    "preview": "vite preview",
+    "electron:build": "npm run build && electron-builder --win",
+    "electron:build:dir": "npm run build && electron-builder --dir",
+    "format": "oxfmt",
+    "electron:build:cloud": "npm run build && node scripts/build-cloud-installer.cjs",
+    "test:central": "npm test --prefix server"
+  },
+  "dependencies": {
+    "better-sqlite3": "^13.0.3",
+    "lucide-react": "^1.31.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "recharts": "^3.10.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^6.0.0",
+    "concurrently": "^9.2.0",
+    "electron": "^37.2.6",
+    "electron-builder": "^26.0.12",
+    "oxfmt": "^0.2.0",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.7.0",
+    "vite": "^8.0.0",
+    "wait-on": "^8.0.3"
+  },
+  "description": "Sistema de gestión comercial para Valentina Confecciones",
+  "main": "electron-main.cjs",
+  "build": {
+    "appId": "com.valentinaconfecciones.sistema",
+    "productName": "Valentina Confecciones",
+    "directories": {
+      "output": "release/instalador-1.0.3"
+    },
+    "files": [
+      "dist/**/*",
+      "electron-main.cjs",
+      "preload.cjs",
+      "database.cjs",
+      "package.json",
+      "price-seed.cjs",
+      "data/precios-iniciales.json",
+      "client-links.cjs",
+      "shared-options.cjs",
+      "auth.cjs",
+      "remote-client.cjs"
+    ],
+    "extraResources": [
+      {
+        "from": "build/icon.ico",
+        "to": "assets/icon.ico"
+      }
+    ],
+    "win": {
+      "icon": "build/icon.ico",
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "artifactName": "Valentina-Confecciones-Setup-${version}.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Valentina Confecciones",
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico",
+      "installerHeaderIcon": "build/icon.ico",
+      "deleteAppDataOnUninstall": false
+    }
+  }
+}

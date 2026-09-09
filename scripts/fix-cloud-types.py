@@ -1,0 +1,4 @@
+from pathlib import Path
+p=Path('src/App.tsx');s=p.read_text(encoding='utf-8').replace('const [company, setCompany] = useState({','const [company, setCompany] = useState<Company>({',1);p.write_text(s,encoding='utf-8')
+p=Path('src/components/Clients.tsx');s=p.read_text(encoding='utf-8').replace('(form as Record<string, string>)[f.key]',"String((form as unknown as Record<string, unknown>)[f.key] ?? '')");p.write_text(s,encoding='utf-8')
+p=Path('server/test/fixture.cjs');s=p.read_text(encoding='utf-8').replace('async function fixture(){','async function fixture(options={seed:true,admin:{nombre:\'Administrador de prueba\',email:\'admin@example.test\',password:\'solo-para-pruebas-123\'}}){').replace("await migrate(db,{seed:true,admin:{nombre:'Administrador de prueba',email:'admin@example.test',password:'solo-para-pruebas-123'}})",'await migrate(db,options)');p.write_text(s,encoding='utf-8')

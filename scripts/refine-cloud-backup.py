@@ -1,0 +1,3 @@
+from pathlib import Path
+p=Path('server/service.cjs');s=p.read_text(encoding='utf-8').replace('for(const table of Object.keys(schema))tables[table]=await rows',"for(const table of [...Object.keys(schema),'migration_runs','migration_source_rows'])tables[table]=await rows",1);p.write_text(s,encoding='utf-8')
+p=Path('server/import-sqlite.cjs');s=p.read_text(encoding='utf-8').replace("extra=Object.fromEntries(Object.entries(original).filter(([k])=>!known.has(k)))","extra={...(original.legacy_extra||{}),...Object.fromEntries(Object.entries(original).filter(([k])=>!known.has(k)&&!['legacy_extra','_version','id_ref'].includes(k)))}");p.write_text(s,encoding='utf-8')
